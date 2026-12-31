@@ -13,7 +13,7 @@ I'm currently contributing to research, TAing engineering courses, developing in
   
 - [**License Plate Detection with Downstream OCR**](https://github.com/asadikk/alpr-detector-benchmark.git): One-stage vs. two-stage vs. transformer detectors.
   
-- [**E-Scooters and Bike Share: A Causal Re-estimate**](https://github.com/asadikk/causal-inference-econometrics.git): Re-estimating the 2019 Chicago scooter pilot's effect on Divvy ridership
+- [**E-Scooters and Bike Share: A Causal Re-estimate**](https://github.com/asadikk/causal-inference-econometrics.git): Estimating the 2019 Chicago scooter pilot's effect on Divvy ridership.
 
 ### 👨‍💻 Previous Experience
 
